@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: #fff;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body{
+  padding: 2rem;
+  background-color: #000;
+}
+button, input{
+  color: #000;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+
+}
+button:active{
+  scale: 0.95;
+}

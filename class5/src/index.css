@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  background-color: black;
+  color: #fff;
+  padding: 2rem;
+}
+
+.Male {
+  background-color: blue;
+  width: fit-content;
+  padding: 20px 40px;
+}
+.Other {
+  background-color: green;
+  width: fit-content;
+  padding: 20px 40px;
+}
+.Female {
+  background-color: rgb(214, 10, 177);
+  width: fit-content;
+  padding: 20px 40px;
+}
