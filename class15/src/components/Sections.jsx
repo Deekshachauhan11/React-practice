@@ -1,14 +1,13 @@
 import React from 'react'
-import Section1 from './components/Section1'
-import Section2 from './components/Section2'
+import Section1 from './Section1'
+import Section2 from './Section2'
 
 
 const Sections = () => {
   return (
-    <div className='h-[90vh] bg-gray-200'>
+    <div className='h-[82vh] bg-gray-200 flex justify-between'>
       <Section1 />
       <Section2 />
-
     </div>
   )
 }

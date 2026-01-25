@@ -6,7 +6,7 @@ import Sections from './components/Sections'
 
 const App = () => {
   return (
-    <div className='text-2xl'>
+    <div>
       <Navbar />
       <Sections />
       <Footer />
